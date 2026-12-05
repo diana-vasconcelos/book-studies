@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# C / C++ compiled files
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
